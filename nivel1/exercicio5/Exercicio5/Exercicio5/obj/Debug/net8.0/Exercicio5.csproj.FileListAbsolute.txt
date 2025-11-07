@@ -1,0 +1,14 @@
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\bin\Debug\net8.0\Exercicio5.exe
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\bin\Debug\net8.0\Exercicio5.deps.json
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\bin\Debug\net8.0\Exercicio5.runtimeconfig.json
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\bin\Debug\net8.0\Exercicio5.dll
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\bin\Debug\net8.0\Exercicio5.pdb
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\obj\Debug\net8.0\Exercicio5.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\obj\Debug\net8.0\Exercicio5.AssemblyInfoInputs.cache
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\obj\Debug\net8.0\Exercicio5.AssemblyInfo.cs
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\obj\Debug\net8.0\Exercicio5.csproj.CoreCompileInputs.cache
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\obj\Debug\net8.0\Exercicio5.dll
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\obj\Debug\net8.0\refint\Exercicio5.dll
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\obj\Debug\net8.0\Exercicio5.pdb
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\obj\Debug\net8.0\Exercicio5.genruntimeconfig.cache
+C:\CSharp-RocketSeat\nivel1\exercicio5\Exercicio5\Exercicio5\obj\Debug\net8.0\ref\Exercicio5.dll
