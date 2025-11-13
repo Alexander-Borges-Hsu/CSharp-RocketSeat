@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CSharp-RocketSeat\\nivel3\\GerenciadorLivraria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D1C5B00-950D-4B45-BE54-50D0002D10BD}|GerenciadorLivraria\\GerenciadorLivraria.csproj|c:\\csharp-rocketseat\\nivel3\\gerenciadorlivraria\\gerenciadorlivraria\\controllers\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D1C5B00-950D-4B45-BE54-50D0002D10BD}|GerenciadorLivraria\\GerenciadorLivraria.csproj|solutionrelative:gerenciadorlivraria\\controllers\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D1C5B00-950D-4B45-BE54-50D0002D10BD}|GerenciadorLivraria\\GerenciadorLivraria.csproj|c:\\csharp-rocketseat\\nivel3\\gerenciadorlivraria\\gerenciadorlivraria\\validacao\\livro\\deletarlivro\\deletarlivrovalidacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D1C5B00-950D-4B45-BE54-50D0002D10BD}|GerenciadorLivraria\\GerenciadorLivraria.csproj|solutionrelative:gerenciadorlivraria\\validacao\\livro\\deletarlivro\\deletarlivrovalidacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeletarLivroValidacao.cs",
+              "DocumentMoniker": "C:\\CSharp-RocketSeat\\nivel3\\GerenciadorLivraria\\GerenciadorLivraria\\Validacao\\Livro\\DeletarLivro\\DeletarLivroValidacao.cs",
+              "RelativeDocumentMoniker": "GerenciadorLivraria\\Validacao\\Livro\\DeletarLivro\\DeletarLivroValidacao.cs",
+              "ToolTip": "C:\\CSharp-RocketSeat\\nivel3\\GerenciadorLivraria\\GerenciadorLivraria\\Validacao\\Livro\\DeletarLivro\\DeletarLivroValidacao.cs",
+              "RelativeToolTip": "GerenciadorLivraria\\Validacao\\Livro\\DeletarLivro\\DeletarLivroValidacao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T20:35:23.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LivroController.cs",
+              "DocumentMoniker": "C:\\CSharp-RocketSeat\\nivel3\\GerenciadorLivraria\\GerenciadorLivraria\\Controllers\\LivroController.cs",
+              "RelativeDocumentMoniker": "GerenciadorLivraria\\Controllers\\LivroController.cs",
+              "ToolTip": "C:\\CSharp-RocketSeat\\nivel3\\GerenciadorLivraria\\GerenciadorLivraria\\Controllers\\LivroController.cs",
+              "RelativeToolTip": "GerenciadorLivraria\\Controllers\\LivroController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T16:21:24.664Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

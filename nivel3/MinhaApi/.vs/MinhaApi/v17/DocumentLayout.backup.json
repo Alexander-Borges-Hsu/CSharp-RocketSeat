@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CSharp-RocketSeat\\nivel3ApiDotNet\\MinhaApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{441BAE02-5A14-4C6C-803F-CE7D71DA47A1}|MinhaApi\\MinhaApi.csproj|c:\\csharp-rocketseat\\nivel3apidotnet\\minhaapi\\minhaapi\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441BAE02-5A14-4C6C-803F-CE7D71DA47A1}|MinhaApi\\MinhaApi.csproj|solutionrelative:minhaapi\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441BAE02-5A14-4C6C-803F-CE7D71DA47A1}|MinhaApi\\MinhaApi.csproj|c:\\csharp-rocketseat\\nivel3apidotnet\\minhaapi\\minhaapi\\comunicacao\\resposta\\usuario\\pegarusuarios\\pegarusuariosresposta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441BAE02-5A14-4C6C-803F-CE7D71DA47A1}|MinhaApi\\MinhaApi.csproj|solutionrelative:minhaapi\\comunicacao\\resposta\\usuario\\pegarusuarios\\pegarusuariosresposta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441BAE02-5A14-4C6C-803F-CE7D71DA47A1}|MinhaApi\\MinhaApi.csproj|c:\\csharp-rocketseat\\nivel3apidotnet\\minhaapi\\minhaapi\\modelos\\usuario\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441BAE02-5A14-4C6C-803F-CE7D71DA47A1}|MinhaApi\\MinhaApi.csproj|solutionrelative:minhaapi\\modelos\\usuario\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441BAE02-5A14-4C6C-803F-CE7D71DA47A1}|MinhaApi\\MinhaApi.csproj|c:\\csharp-rocketseat\\nivel3apidotnet\\minhaapi\\minhaapi\\comunicacao\\resposta\\usuario\\pegarusuarioporid\\pegarusuarioporidresposta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441BAE02-5A14-4C6C-803F-CE7D71DA47A1}|MinhaApi\\MinhaApi.csproj|solutionrelative:minhaapi\\comunicacao\\resposta\\usuario\\pegarusuarioporid\\pegarusuarioporidresposta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\CSharp-RocketSeat\\nivel3ApiDotNet\\MinhaApi\\MinhaApi\\Modelos\\Usuario\\Usuario.cs",
+              "RelativeDocumentMoniker": "MinhaApi\\Modelos\\Usuario\\Usuario.cs",
+              "ToolTip": "C:\\CSharp-RocketSeat\\nivel3ApiDotNet\\MinhaApi\\MinhaApi\\Modelos\\Usuario\\Usuario.cs",
+              "RelativeToolTip": "MinhaApi\\Modelos\\Usuario\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:04:09.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PegarUsuariosResposta.cs",
+              "DocumentMoniker": "C:\\CSharp-RocketSeat\\nivel3ApiDotNet\\MinhaApi\\MinhaApi\\Comunicacao\\Resposta\\Usuario\\PegarUsuarios\\PegarUsuariosResposta.cs",
+              "RelativeDocumentMoniker": "MinhaApi\\Comunicacao\\Resposta\\Usuario\\PegarUsuarios\\PegarUsuariosResposta.cs",
+              "ToolTip": "C:\\CSharp-RocketSeat\\nivel3ApiDotNet\\MinhaApi\\MinhaApi\\Comunicacao\\Resposta\\Usuario\\PegarUsuarios\\PegarUsuariosResposta.cs",
+              "RelativeToolTip": "MinhaApi\\Comunicacao\\Resposta\\Usuario\\PegarUsuarios\\PegarUsuariosResposta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:02:59.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\CSharp-RocketSeat\\nivel3ApiDotNet\\MinhaApi\\MinhaApi\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "MinhaApi\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\CSharp-RocketSeat\\nivel3ApiDotNet\\MinhaApi\\MinhaApi\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "MinhaApi\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:55:16.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PegarUsuarioPorIdResposta.cs",
+              "DocumentMoniker": "C:\\CSharp-RocketSeat\\nivel3ApiDotNet\\MinhaApi\\MinhaApi\\Comunicacao\\Resposta\\Usuario\\PegarUsuarioPorId\\PegarUsuarioPorIdResposta.cs",
+              "RelativeDocumentMoniker": "MinhaApi\\Comunicacao\\Resposta\\Usuario\\PegarUsuarioPorId\\PegarUsuarioPorIdResposta.cs",
+              "ToolTip": "C:\\CSharp-RocketSeat\\nivel3ApiDotNet\\MinhaApi\\MinhaApi\\Comunicacao\\Resposta\\Usuario\\PegarUsuarioPorId\\PegarUsuarioPorIdResposta.cs",
+              "RelativeToolTip": "MinhaApi\\Comunicacao\\Resposta\\Usuario\\PegarUsuarioPorId\\PegarUsuarioPorIdResposta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:10:58.197Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
