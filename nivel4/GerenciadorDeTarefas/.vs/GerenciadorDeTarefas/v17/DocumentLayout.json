@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorDeTarefas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7BB2116-8C06-4B95-9322-20051E2021A2}|Aplicacao\\Aplicacao.csproj|c:\\csharp-rocketseat\\nivel4\\gerenciadordetarefas\\aplicacao\\usecases\\tarefas\\atualizartarefa\\atualizartarefausecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7BB2116-8C06-4B95-9322-20051E2021A2}|Aplicacao\\Aplicacao.csproj|solutionrelative:aplicacao\\usecases\\tarefas\\atualizartarefa\\atualizartarefausecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E4151A-1C71-4631-BB9D-FE31F88AE309}|GerenciadorDeTarefas\\GerenciadorDeTarefas.csproj|c:\\csharp-rocketseat\\nivel4\\gerenciadordetarefas\\gerenciadordetarefas\\controllers\\tarefacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E4151A-1C71-4631-BB9D-FE31F88AE309}|GerenciadorDeTarefas\\GerenciadorDeTarefas.csproj|solutionrelative:gerenciadordetarefas\\controllers\\tarefacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7BB2116-8C06-4B95-9322-20051E2021A2}|Aplicacao\\Aplicacao.csproj|c:\\csharp-rocketseat\\nivel4\\gerenciadordetarefas\\aplicacao\\usecases\\tarefas\\deletartarefa\\deletartarefausecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7BB2116-8C06-4B95-9322-20051E2021A2}|Aplicacao\\Aplicacao.csproj|solutionrelative:aplicacao\\usecases\\tarefas\\deletartarefa\\deletartarefausecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0058B14C-A5D9-43DE-B2E4-78AA47520491}|Comunicacao\\Comunicacao.csproj|c:\\csharp-rocketseat\\nivel4\\gerenciadordetarefas\\comunicacao\\respostas\\erro\\erroexcecao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0058B14C-A5D9-43DE-B2E4-78AA47520491}|Comunicacao\\Comunicacao.csproj|solutionrelative:comunicacao\\respostas\\erro\\erroexcecao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ErroExcecao.cs",
+              "DocumentMoniker": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorDeTarefas\\Comunicacao\\Respostas\\Erro\\ErroExcecao.cs",
+              "RelativeDocumentMoniker": "Comunicacao\\Respostas\\Erro\\ErroExcecao.cs",
+              "ToolTip": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorDeTarefas\\Comunicacao\\Respostas\\Erro\\ErroExcecao.cs",
+              "RelativeToolTip": "Comunicacao\\Respostas\\Erro\\ErroExcecao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:27:33.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeletarTarefaUseCase.cs",
+              "DocumentMoniker": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorDeTarefas\\Aplicacao\\UseCases\\Tarefas\\DeletarTarefa\\DeletarTarefaUseCase.cs",
+              "RelativeDocumentMoniker": "Aplicacao\\UseCases\\Tarefas\\DeletarTarefa\\DeletarTarefaUseCase.cs",
+              "ToolTip": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorDeTarefas\\Aplicacao\\UseCases\\Tarefas\\DeletarTarefa\\DeletarTarefaUseCase.cs",
+              "RelativeToolTip": "Aplicacao\\UseCases\\Tarefas\\DeletarTarefa\\DeletarTarefaUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:24:44.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AtualizarTarefaUseCase.cs",
+              "DocumentMoniker": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorDeTarefas\\Aplicacao\\UseCases\\Tarefas\\AtualizarTarefa\\AtualizarTarefaUseCase.cs",
+              "RelativeDocumentMoniker": "Aplicacao\\UseCases\\Tarefas\\AtualizarTarefa\\AtualizarTarefaUseCase.cs",
+              "ToolTip": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorDeTarefas\\Aplicacao\\UseCases\\Tarefas\\AtualizarTarefa\\AtualizarTarefaUseCase.cs",
+              "RelativeToolTip": "Aplicacao\\UseCases\\Tarefas\\AtualizarTarefa\\AtualizarTarefaUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T12:32:47.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TarefaController.cs",
+              "DocumentMoniker": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorDeTarefas\\GerenciadorDeTarefas\\Controllers\\TarefaController.cs",
+              "RelativeDocumentMoniker": "GerenciadorDeTarefas\\Controllers\\TarefaController.cs",
+              "ToolTip": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorDeTarefas\\GerenciadorDeTarefas\\Controllers\\TarefaController.cs",
+              "RelativeToolTip": "GerenciadorDeTarefas\\Controllers\\TarefaController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAUwFUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:06:23.891Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

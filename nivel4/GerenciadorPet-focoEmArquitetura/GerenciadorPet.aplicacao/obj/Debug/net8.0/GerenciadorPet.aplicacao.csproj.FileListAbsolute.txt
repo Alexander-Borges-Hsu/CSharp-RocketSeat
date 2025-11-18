@@ -1,0 +1,16 @@
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\obj\Debug\net8.0\GerenciadorPet.aplicacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\obj\Debug\net8.0\GerenciadorPet.aplicacao.AssemblyInfoInputs.cache
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\obj\Debug\net8.0\GerenciadorPet.aplicacao.AssemblyInfo.cs
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\obj\Debug\net8.0\GerenciadorPet.aplicacao.csproj.CoreCompileInputs.cache
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\obj\Debug\net8.0\GerenciadorPet.aplicacao.sourcelink.json
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\bin\Debug\net8.0\GerenciadorPet.aplicacao.deps.json
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\bin\Debug\net8.0\GerenciadorPet.aplicacao.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\bin\Debug\net8.0\GerenciadorPet.aplicacao.pdb
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\bin\Debug\net8.0\GerenciadroPet.Comunicacao.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\bin\Debug\net8.0\GerenciadroPet.Comunicacao.pdb
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\obj\Debug\net8.0\GerenciadorPet.aplicacao.csproj.AssemblyReference.cache
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\obj\Debug\net8.0\Gerencia.23E8FD09.Up2Date
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\obj\Debug\net8.0\GerenciadorPet.aplicacao.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\obj\Debug\net8.0\refint\GerenciadorPet.aplicacao.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\obj\Debug\net8.0\GerenciadorPet.aplicacao.pdb
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadorPet.aplicacao\obj\Debug\net8.0\ref\GerenciadorPet.aplicacao.dll

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "GerenciadorPet.aplicacao/1.0.0": {
+        "dependencies": {
+          "GerenciadroPet.Comunicacao": "1.0.0"
+        },
+        "runtime": {
+          "GerenciadorPet.aplicacao.dll": {}
+        }
+      },
+      "GerenciadroPet.Comunicacao/1.0.0": {
+        "runtime": {
+          "GerenciadroPet.Comunicacao.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GerenciadorPet.aplicacao/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GerenciadroPet.Comunicacao/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

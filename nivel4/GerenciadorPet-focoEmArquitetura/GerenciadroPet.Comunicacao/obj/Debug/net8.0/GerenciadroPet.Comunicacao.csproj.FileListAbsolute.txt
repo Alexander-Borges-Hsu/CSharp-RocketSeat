@@ -1,0 +1,12 @@
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadroPet.Comunicacao\obj\Debug\net8.0\GerenciadroPet.Comunicacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadroPet.Comunicacao\obj\Debug\net8.0\GerenciadroPet.Comunicacao.AssemblyInfoInputs.cache
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadroPet.Comunicacao\obj\Debug\net8.0\GerenciadroPet.Comunicacao.AssemblyInfo.cs
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadroPet.Comunicacao\obj\Debug\net8.0\GerenciadroPet.Comunicacao.csproj.CoreCompileInputs.cache
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadroPet.Comunicacao\obj\Debug\net8.0\GerenciadroPet.Comunicacao.sourcelink.json
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadroPet.Comunicacao\bin\Debug\net8.0\GerenciadroPet.Comunicacao.deps.json
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadroPet.Comunicacao\bin\Debug\net8.0\GerenciadroPet.Comunicacao.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadroPet.Comunicacao\bin\Debug\net8.0\GerenciadroPet.Comunicacao.pdb
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadroPet.Comunicacao\obj\Debug\net8.0\GerenciadroPet.Comunicacao.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadroPet.Comunicacao\obj\Debug\net8.0\refint\GerenciadroPet.Comunicacao.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadroPet.Comunicacao\obj\Debug\net8.0\GerenciadroPet.Comunicacao.pdb
+C:\CSharp-RocketSeat\nivel4\GerenciadorPet-focoEmArquitetura\GerenciadroPet.Comunicacao\obj\Debug\net8.0\ref\GerenciadroPet.Comunicacao.dll

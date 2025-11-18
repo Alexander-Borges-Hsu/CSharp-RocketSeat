@@ -1,0 +1,13 @@
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\Comunicacao\bin\Debug\net8.0\Comunicacao.deps.json
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\Comunicacao\bin\Debug\net8.0\Comunicacao.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\Comunicacao\bin\Debug\net8.0\Comunicacao.pdb
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\Comunicacao\obj\Debug\net8.0\Comunicacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\Comunicacao\obj\Debug\net8.0\Comunicacao.AssemblyInfoInputs.cache
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\Comunicacao\obj\Debug\net8.0\Comunicacao.AssemblyInfo.cs
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\Comunicacao\obj\Debug\net8.0\Comunicacao.csproj.CoreCompileInputs.cache
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\Comunicacao\obj\Debug\net8.0\Comunicacao.sourcelink.json
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\Comunicacao\obj\Debug\net8.0\Comunicacao.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\Comunicacao\obj\Debug\net8.0\refint\Comunicacao.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\Comunicacao\obj\Debug\net8.0\Comunicacao.pdb
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\Comunicacao\obj\Debug\net8.0\ref\Comunicacao.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\Comunicacao\obj\Debug\net8.0\Comunicacao.csproj.AssemblyReference.cache

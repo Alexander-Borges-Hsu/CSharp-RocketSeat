@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorPet-focoEmArquitetura\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89A59989-DF6F-4AC4-9771-9FF84956FF33}|GerenciadorPet.aplicacao\\GerenciadorPet.aplicacao.csproj|c:\\csharp-rocketseat\\nivel4\\gerenciadorpet-focoemarquitetura\\gerenciadorpet.aplicacao\\usecases\\pet\\deletarpet\\deletarpetusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89A59989-DF6F-4AC4-9771-9FF84956FF33}|GerenciadorPet.aplicacao\\GerenciadorPet.aplicacao.csproj|solutionrelative:gerenciadorpet.aplicacao\\usecases\\pet\\deletarpet\\deletarpetusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F1F38FC-F0CA-45E4-A2FF-0AADDDF4C0BE}|GerenciadorPet.API\\GerenciadorPet.API.csproj|c:\\csharp-rocketseat\\nivel4\\gerenciadorpet-focoemarquitetura\\gerenciadorpet.api\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F1F38FC-F0CA-45E4-A2FF-0AADDDF4C0BE}|GerenciadorPet.API\\GerenciadorPet.API.csproj|solutionrelative:gerenciadorpet.api\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeletarPetUseCase.cs",
+              "DocumentMoniker": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorPet-focoEmArquitetura\\GerenciadorPet.aplicacao\\UseCases\\Pet\\DeletarPet\\DeletarPetUseCase.cs",
+              "RelativeDocumentMoniker": "GerenciadorPet.aplicacao\\UseCases\\Pet\\DeletarPet\\DeletarPetUseCase.cs",
+              "ToolTip": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorPet-focoEmArquitetura\\GerenciadorPet.aplicacao\\UseCases\\Pet\\DeletarPet\\DeletarPetUseCase.cs",
+              "RelativeToolTip": "GerenciadorPet.aplicacao\\UseCases\\Pet\\DeletarPet\\DeletarPetUseCase.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwCYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:43:39.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PetController.cs",
+              "DocumentMoniker": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorPet-focoEmArquitetura\\GerenciadorPet.API\\Controllers\\PetController.cs",
+              "RelativeDocumentMoniker": "GerenciadorPet.API\\Controllers\\PetController.cs",
+              "ToolTip": "C:\\CSharp-RocketSeat\\nivel4\\GerenciadorPet-focoEmArquitetura\\GerenciadorPet.API\\Controllers\\PetController.cs",
+              "RelativeToolTip": "GerenciadorPet.API\\Controllers\\PetController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAowD4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:56:17.929Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\bin\Debug\net8.0\ContextDb.deps.json
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\bin\Debug\net8.0\ContextDb.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\bin\Debug\net8.0\ContextDb.pdb
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\bin\Debug\net8.0\Comunicacao.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\bin\Debug\net8.0\Comunicacao.pdb
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\obj\Debug\net8.0\ContextDb.csproj.AssemblyReference.cache
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\obj\Debug\net8.0\ContextDb.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\obj\Debug\net8.0\ContextDb.AssemblyInfoInputs.cache
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\obj\Debug\net8.0\ContextDb.AssemblyInfo.cs
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\obj\Debug\net8.0\ContextDb.csproj.CoreCompileInputs.cache
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\obj\Debug\net8.0\ContextDb.sourcelink.json
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\obj\Debug\net8.0\ContextDb.csproj.Up2Date
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\obj\Debug\net8.0\ContextDb.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\obj\Debug\net8.0\refint\ContextDb.dll
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\obj\Debug\net8.0\ContextDb.pdb
+C:\CSharp-RocketSeat\nivel4\GerenciadorDeTarefas\ContextDb\obj\Debug\net8.0\ref\ContextDb.dll
